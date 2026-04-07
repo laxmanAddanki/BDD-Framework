@@ -1,0 +1,26 @@
+{
+  "name": "bdd-framework",
+  "version": "1.0.0",
+  "description": "Implementation of sauce labs code using type script BDD framework",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laxmanAddanki/BDD-Framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/laxmanAddanki/BDD-Framework/issues"
+  },
+  "homepage": "https://github.com/laxmanAddanki/BDD-Framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.7.0"
+  }
+}
